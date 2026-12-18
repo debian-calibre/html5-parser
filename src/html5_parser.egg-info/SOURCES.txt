@@ -4,8 +4,8 @@ README.rst
 genattrs.py
 genencodings.py
 gentags.py
+pyproject.toml
 run_tests.py
-setup.cfg
 setup.py
 unix_build.py
 gumbo/attribute.c
