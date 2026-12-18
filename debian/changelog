@@ -1,4 +1,4 @@
-html5-parser (0.5.1-1) UNRELEASED; urgency=medium
+html5-parser (0.5.1-1) unstable; urgency=medium
 
   * Drop unused version mangle
   * Upstream file name was changed from "html5-parser" to "html5_parser"
@@ -7,7 +7,7 @@ html5-parser (0.5.1-1) UNRELEASED; urgency=medium
   * Rediff patches
   * Add required build tool: pybuild-plugin-pyproject
 
- -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Fri, 18 Dec 2026 15:39:46 +0900
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Fri, 18 Dec 2026 15:42:48 +0900
 
 html5-parser (0.4.12+ds1-3) unstable; urgency=medium
 
