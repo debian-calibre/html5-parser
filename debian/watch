@@ -1,5 +1,5 @@
 Version: 5
 
 Source: https://pypi.debian.net/html5-parser/
-Matching-Pattern: html5[-_]parser-(.+)\.(?:zip|tgz|tbz|txz|(?:tar\.(?:gz|bz2|xz)))
+Matching-Pattern: html5[-_]parser-(.+)\.(?:tar\.gz)
 Uversion-Mangle: s/(rc|a|b|c)/~$1/
