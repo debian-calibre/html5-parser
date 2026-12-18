@@ -12,7 +12,7 @@ on hppa:
  1 file changed, 3 insertions(+)
 
 diff --git a/test/basic.py b/test/basic.py
-index b0ef237..a054925 100644
+index 9e4701f..77e6d5a 100644
 --- a/test/basic.py
 +++ b/test/basic.py
 @@ -6,6 +6,8 @@ from __future__ import (absolute_import, division, print_function,
@@ -24,7 +24,7 @@ index b0ef237..a054925 100644
  
  from lxml import etree
  
-@@ -85,6 +87,7 @@ class BasicTests(TestCase):
+@@ -88,6 +90,7 @@ class BasicTests(TestCase):
              '<html xmlns="http://www.w3.org/1999/xhtml"><head><title/>'
              '<title>t</title><link href="h"/></head><body/></html>')
  
